@@ -24,7 +24,7 @@ import tempfile
 import time
 from xml.sax.saxutils import escape as _xml_escape
 
-VERSION = "0.7.4"
+VERSION = "0.7.5"
 TOOL_NAME = "yotta-present"
 CN_NAME = "元呈"
 
